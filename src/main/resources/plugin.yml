@@ -1,0 +1,39 @@
+name: YonKous
+version: 1.0.0
+main: com.younkons.yonkous.YonKousPlugin
+api-version: '1.21'
+author: YonKous
+description: Plugin do servidor YonKous
+
+commands:
+  saldo:
+    description: Mostra seu saldo.
+  pagar:
+    description: Transfere MineCoins.
+  mc:
+    description: Administração da economia.
+  clas:
+    description: Sistema de clãs.
+  loja:
+    description: Loja do servidor.
+  add_adm:
+    description: Administração de jogadores.
+  disfarca:
+    description: Modo de observação.
+  expul:
+    description: Expulsa jogadores.
+  ban:
+    description: Bane jogadores.
+  suporte:
+    description: Sistema de suporte.
+  abuse:
+    description: Inicia evento.
+  terminar:
+    description: Termina evento.
+  tesouro:
+    description: Sistema de tesouros.
+
+permissions:
+  yonkous.admin:
+    description: Administração do YonKous.
+    default: op
