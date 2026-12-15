@@ -80,7 +80,10 @@ public final class YonKousPlugin extends JavaPlugin implements Listener {
                 if (!admin(sender) || a.length != 2) { msg(sender, "Uso: /add_adm <jogador> <temporario|permanente|remover>"); return true; }
                 Player p = target(a[0]); if (p == null) { msg(sender, "O jogador precisa estar online."); return true; }
                 if (a[1].equalsIgnoreCase("remover")) { p.removeAttachment(getAttachment(p)); msg(sender, "Permissão temporária removida (permissão OP permanente deve ser removida pelo console). "); }
-                else if (a[1].equalsIgnoreCase("temporario")) { p.addAttachment(this, "yonkous.admin", true, 20L * 60 * 60); msg(sender, "Admin temporário concedido por 1 hora."); }
+                else if (a[1].equalsIgnoreCase("temporario")) {
+    p.addAttachment(this, "yonkous.admin", true, 20 * 60 * 60);
+    msg(sender, "Admin temporário concedido por 1 hora.");
+                }
                 else if (a[1].equalsIgnoreCase("permanente")) { p.setOp(true); msg(sender, "OP concedido a " + p.getName() + "."); }
                 else msg(sender, "Escolha temporario, permanente ou remover."); return true;
             }
